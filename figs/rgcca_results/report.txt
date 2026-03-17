@@ -1,0 +1,52 @@
+
+= = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = =
+RGCCA ANALYSIS COMPLETE - FINAL REPORT
+= = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = =
+
+DATA SUMMARY:
+  Samples: 100
+  Language features: 193
+  Cognition features: 19
+
+MODEL PARAMETERS:
+  Tau (language): 0.10
+  Tau (cognition): 0.10
+  Canonical correlation: 0.6861
+
+VARIANCE EXPLAINED:
+  Language features: 17.69%
+  Cognition features: 34.78%
+
+STABILITY ASSESSMENT:
+  LOOCV correlation: 0.6536 ± 0.0054
+  Split-half reliability: -0.016 (95% CI: [-0.620, 0.426])
+
+COUNT OF TOP FEATURES (|LOADING| > MEAN(|ALL LOADINGS|) + SD(|ALL LOADINGS|)):
+language CCA block: 
+	mean: 0.131
+	SD: 0.096
+	threshold: 0.227
+	count: 32 
+cognition CCA block: 
+	mean: 0.33
+	SD: 0.177
+	threshold: 0.507
+	count: 3
+
+TOP LANGUAGE FEATURES (by loading magnitude):
+                                   feature    loading
+1                                RAN___6b6  0.4664041
+2    phonemic___sem__community_returns_max -0.4307715
+3    phonemic___sem__community_returns_sum -0.3673603
+4    phonemic___sem__community_returns_avg -0.3631389
+5          phonemic___sem__archetypal_area -0.3504575
+6    phonemic___pwe__community_returns_avg -0.3488574
+7       phonemic___sem__spatial_similarity -0.3454638
+8             phonemic___unique_word_count -0.3448183
+9  phonemic___sem__path_euclidean_distance -0.3349296
+10   phonemic___pwe__community_returns_max -0.3294319
+
+= = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = =
+All results saved to '/Dedicated/jmichaelson-wdata/msmuhammad/git-repo/language-cognition-components/data/derivatives/rgcca-results/rgcca_complete_results.rds'
+Visualizations saved to '/Dedicated/jmichaelson-wdata/msmuhammad/git-repo/language-cognition-components/figs/rgcca_results/'
+= = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = =
